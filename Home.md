@@ -1,1 +1,1 @@
-Welcome to the million wiki!
+Welcome to the Million documentation! Here you can find resources and documentation on the API.
