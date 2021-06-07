@@ -64,18 +64,3 @@ import { className } from 'million';
 
 const classesAsString = className({ class1: true, class2: false, class3: 1 + 1 === 2 }); // 'class1 class3'
 ```
-
-### `tsx`
-
-```tsx
-import { createElement, patch } from 'million';
-
-const App = (text: string) => {
-  return <div id="app">{text}</div>;
-};
-
-const app = createElement(App('Hello World'));
-document.body.appendChild(app);
-
-patch(app, App('Goodbye World'));
-```
