@@ -18,7 +18,6 @@ const vnode2 = m('div', { id: 'app' }, ['Hello World'], {
     // Runs on element update
   }
 });
-const staticVNode = m('div', { id: 'app' }, ['Hello World'], _, /* skip tag/props */ true, /* skip children */ true);
 ```
 
 ### `patch`
