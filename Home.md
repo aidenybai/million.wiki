@@ -4,20 +4,12 @@ Welcome to the Million documentation! Here you can find resources and documentat
 
 ### `m`
 
-It is recommended that you use `m` to create vnodes. It accepts a tag as a string, an optional props object, and an optional array of children. Additionally, an optional hooks object, an optional skip boolean to skip diffing of the tag/props, and an optional skipChildren boolean to skip diffing of children.
+It is recommended that you use `m` to create vnodes. It accepts a tag as a string, an optional props object, and an optional array of children.
 
 ```js
 import { _, m } from 'million';
 
 const vnode1 = m('div', { id: 'app' }, ['Hello World']);
-const vnode2 = m('div', { id: 'app' }, ['Hello World'], {
-  init() {
-    // Runs on start
-  },
-  update() {
-    // Runs on element update
-  }
-});
 ```
 
 ### `patch`
