@@ -9,7 +9,7 @@ It is recommended that you use `m` to create vnodes. It accepts a tag as a strin
 ```js
 import { _, m } from 'million';
 
-const vnode1 = m('div', { id: 'app' }, ['Hello World']);
+const vnode = m('div', { id: 'app' }, ['Hello World']);
 ```
 
 ### `patch`
