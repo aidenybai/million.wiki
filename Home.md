@@ -1,12 +1,10 @@
 Welcome to the Million documentation! Here you can find resources and documentation on the API.
 
-## Internals
-
 ## Functions
 
 ### `m`
 
-It is recommended that you use `m` to create vnodes. It accepts a tag as a string, an optional props object, and an optional array of children.
+It is recommended that you use `m` to create vnodes. It accepts a tag as a string, an optional props object, and an optional array of children. 
 
 ```js
 import { m } from 'million';
@@ -56,19 +54,4 @@ The `className` function converts an object with conditional classes into a stri
 import { className } from 'million';
 
 const classesAsString = className({ class1: true, class2: false, class3: 1 + 1 === 2 }); // 'class1 class3'
-```
-
-### `VNode`
-
-Can be a `VElement` or `string`
-
-### `VElement`
-
-```
-VElement {
-  tag: string;
-  props?: VProps;
-  children?: VNode[];
-  key?: string;
-}
 ```
