@@ -1,6 +1,6 @@
-Welcome to the Million documentation! Here you can find resources and documentation on the API.
+Welcome to the Million wiki! Here you can find examples on the API.
 
-## Functions
+## Examples
 
 ### `m`
 
