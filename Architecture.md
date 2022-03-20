@@ -1,4 +1,4 @@
-> 🚧 WORK IN PROGRESS 🚧
+> **🚧 WORK IN PROGRESS 🚧**
 
 This document covers how Million works. It's intended to aid in understanding the code, and helping contributors work with it.
 
