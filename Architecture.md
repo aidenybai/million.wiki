@@ -1,3 +1,5 @@
+> 🚧 WORK IN PROGRESS 🚧
+
 This document covers how Million works. It's intended to aid in understanding the code, and helping contributors work with it.
 
 Note that there are some design decisions that make Million somewhat unorthodox. Keep in mind that this project is quite young and unstable, and some of the implementations are bound to change down the road.
