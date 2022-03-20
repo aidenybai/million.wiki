@@ -13,3 +13,9 @@ The Million is is designed to accomplish a balance between being **fast and comp
 <p align="center">
   <img width="750" src="https://raw.githubusercontent.com/aidenybai/million/main/.github/assets/process-diagram.svg" />
 </p>
+
+### Compile
+
+### Diff
+
+### Patch
