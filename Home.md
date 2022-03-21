@@ -24,20 +24,8 @@ The Million is is designed to accomplish a balance between being **fast and comp
 
   Million assumes that all virtual nodes (**NOT** including entities) to be immutable and non-persistent. If virtual nodes are mutable, there will be an initialization cost and weird side effects and unnecessary complexity that Million attempts to avoid.
 
-## Overview
+## Million, Visualized
 
 <p align="center">
   <img width="750" src="https://raw.githubusercontent.com/aidenybai/million/main/.github/assets/process-diagram.svg" />
 </p>
-
-### Compile
-
-### Diff
-
-#### Node Driver
-
-#### Props Driver
-
-#### Children Driver
-
-### Patch
