@@ -6,7 +6,7 @@ Note that there are some design decisions that make Million somewhat unorthodox.
 
 ## Design Principles
 
-The Million is is designed to accomplish a balance between being **fast and compact**, by trying to execute as **composable and scalable** as it can. It achieves this by relying on directives created by the user.
+The Million is is designed to accomplish a balance between being **fast and compact**, by trying to execute as **composable and scalable** as it can. 
 
 - **Maximize composability and decouple modules**
 
