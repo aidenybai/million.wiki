@@ -10,15 +10,19 @@ The Million is is designed to accomplish a balance between being **fast and comp
 
 - **Maximize composability and decouple modules**
 
-  Lucia only compiles the AST with only dynamic nodes, with static nodes being garbage collected. Lucia also optimizes the AST by making directives, dependencies, and the state's size immutable. This allows for straightforward dependency tracking and thereby making the least amount of DOM operations possible.
+  Million has a highly decoupled API, with modules for additional features opt-in. This allows you to explicitly define the amount of JavaScript you want to ship, while allowing your Virtual DOM to scale. 
 
 - **Create many opportunities for optimization**
 
-  Many patterns in other libraries, such as the mutability of the view are often expensive on performance. Lucia attempts to resolve this through immutable directives (and thereby dependencies), allowing flexibility for the user while maintaining good performance. This way the runtime renderer does not need to check depedencies, interpretation, etc. every render cycle.
+  Million's goal is to allow for many areas of possible optimization by a compiler through [Flags](https://millionjs.org/docs/api/advanced/flags), [Deltas](https://millionjs.org/docs/api/advanced/delta), and [Keys](https://millionjs.org/docs/api/basics/m#optimization-via-keys). This means that if one optimization approach doesn't work, another will. Optimization strategies can also be used in conjunction if beneficial, allowing for optimal performance.
 
-- **Keep the core as lightweight as possible**
+- **Two-pass (diff + patch batching) strategy**
 
-  The goal of Lucia is to be as light as possible, meaning that to achieve this, less code needs to be written. The core should be as fundemental and simple as possible, with abstractions filling in the additional functionality.
+  Million uses a two-pass strategy for diffing and patch. Diffing is done in one pass and patches are collected in a `Effect` array. These patches can be executed in a batch at a scheduled time. This means that reflows and repaints are not calculated along with diffing in the event loop, allowing for segregation and scheduling to occur to improve UI smoothness.  
+
+- **Immutable virtual nodes**
+
+  Million assumes that all virtual nodes (**NOT** including entities) to be immutable and non-persistent. If virtual nodes are mutable, there will be an initialization cost and weird side effects and unnecessary complexity that Million attempts to avoid.
 
 ## Overview
 
