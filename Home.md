@@ -22,7 +22,7 @@ The Million is is designed to accomplish a balance between being **fast and comp
 
 - **Immutable virtual nodes**
 
-  Million assumes that all virtual nodes (**NOT** including entities) to be immutable and non-persistent. If virtual nodes are mutable, there will be an initialization cost and weird side effects and unnecessary complexity that Million attempts to avoid.
+  Million assumes that all virtual nodes (**NOT** including [Entity](https://millionjs.org/docs/api/advanced/entity)) to be immutable and non-persistent. If virtual nodes are mutable, there will be an initialization cost and weird side effects and unnecessary complexity that Million attempts to avoid.
 
 ## Million, Visualized
 
